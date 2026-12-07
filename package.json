@@ -23,7 +23,7 @@
   },
   "homepage": "https://github.com/zjedi/hugo-scroll#readme",
   "devDependencies": {
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-go-template": "^0.0.15"
   }
 }
